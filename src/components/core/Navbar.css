@@ -1,0 +1,93 @@
+/* Navbar Container */
+.nav-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #0C4A60;
+    color: #E1DDDB;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  /* Inner container */
+  .nav-container {
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Logo */
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ABDFF1;
+    letter-spacing: 1px;
+  }
+  
+  /* Links wrapper */
+  .nav-body > div:nth-child(2) {
+    display: flex;
+    gap: 30px;
+  }
+  
+  /* Nav links */
+  .nav-body a {
+    text-decoration: none;
+    color: #E1DDDB;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  
+  /* Hover underline effect */
+  .nav-body a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #EF6C33;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease;
+  }
+  
+  .nav-body a:hover::after {
+    width: 100%;
+  }
+  
+  .nav-body a:hover {
+    color: #ABDFF1;
+  }
+  
+  /* Hire Me Button */
+  .hire {
+    padding: 10px 20px;
+    background: #EF6C33;
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  /* Button hover */
+  .hire:hover {
+    background: transparent;
+    border: 1px solid #EF6C33;
+    color: #EF6C33;
+  }
+  
+  /* Responsive (optional but useful) */
+  @media (max-width: 768px) {
+    .nav-body {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .nav-body > div:nth-child(2) {
+      gap: 15px;
+    }
+  }

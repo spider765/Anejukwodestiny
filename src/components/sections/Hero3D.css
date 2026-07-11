@@ -1,0 +1,10 @@
+.Heroname{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* Tighten spacing between stacked name parts */
+.Heroname span {
+    margin: -0.05em 0;
+}
